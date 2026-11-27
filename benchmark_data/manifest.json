@@ -1,0 +1,162 @@
+[
+  {
+    "index": 1,
+    "name": "common_single_period",
+    "n_steps": 10000,
+    "n_series": 10,
+    "main_period": 24.0,
+    "n_clusters": null
+  },
+  {
+    "index": 2,
+    "name": "common_multi_period",
+    "n_steps": 10000,
+    "n_series": 12,
+    "main_period": 24.0,
+    "n_clusters": null
+  },
+  {
+    "index": 3,
+    "name": "heterogeneous_periods",
+    "n_steps": 10000,
+    "n_series": 15,
+    "main_period": null,
+    "n_clusters": null
+  },
+  {
+    "index": 4,
+    "name": "clustered_periods",
+    "n_steps": 10000,
+    "n_series": 18,
+    "main_period": null,
+    "n_clusters": 3
+  },
+  {
+    "index": 5,
+    "name": "latent_factor_clusters",
+    "n_steps": 10000,
+    "n_series": 24,
+    "main_period": null,
+    "n_clusters": 4
+  },
+  {
+    "index": 6,
+    "name": "trend_plus_seasonal",
+    "n_steps": 10000,
+    "n_series": 12,
+    "main_period": 24.0,
+    "n_clusters": 3
+  },
+  {
+    "index": 7,
+    "name": "amplitude_modulated",
+    "n_steps": 10000,
+    "n_series": 10,
+    "main_period": 24.0,
+    "n_clusters": 2
+  },
+  {
+    "index": 8,
+    "name": "drifting_period",
+    "n_steps": 10000,
+    "n_series": 10,
+    "main_period": 60.0,
+    "n_clusters": 2
+  },
+  {
+    "index": 9,
+    "name": "var_block_stable",
+    "n_steps": 10000,
+    "n_series": 20,
+    "main_period": null,
+    "n_clusters": 4
+  },
+  {
+    "index": 10,
+    "name": "var_with_seasonality",
+    "n_steps": 10000,
+    "n_series": 16,
+    "main_period": 60.0,
+    "n_clusters": 2
+  },
+  {
+    "index": 11,
+    "name": "lead_lag_clusters",
+    "n_steps": 10000,
+    "n_series": 18,
+    "main_period": null,
+    "n_clusters": 3
+  },
+  {
+    "index": 12,
+    "name": "kuramoto_oscillators",
+    "n_steps": 10000,
+    "n_series": 20,
+    "main_period": null,
+    "n_clusters": 4
+  },
+  {
+    "index": 13,
+    "name": "lorenz96_chaos",
+    "n_steps": 10000,
+    "n_series": 20,
+    "main_period": null,
+    "n_clusters": null
+  },
+  {
+    "index": 14,
+    "name": "coupled_van_der_pol",
+    "n_steps": 10000,
+    "n_series": 12,
+    "main_period": null,
+    "n_clusters": 3
+  },
+  {
+    "index": 15,
+    "name": "regime_switching",
+    "n_steps": 10000,
+    "n_series": 12,
+    "main_period": 16.0,
+    "n_clusters": 2
+  },
+  {
+    "index": 16,
+    "name": "garch_sectors",
+    "n_steps": 10000,
+    "n_series": 16,
+    "main_period": 78.0,
+    "n_clusters": 4
+  },
+  {
+    "index": 17,
+    "name": "heavy_tail_anomalies",
+    "n_steps": 10000,
+    "n_series": 10,
+    "main_period": 24.0,
+    "n_clusters": null
+  },
+  {
+    "index": 18,
+    "name": "intermittent_counts",
+    "n_steps": 10000,
+    "n_series": 15,
+    "main_period": 24.0,
+    "n_clusters": 3
+  },
+  {
+    "index": 19,
+    "name": "calendar_load_temperature",
+    "n_steps": 10000,
+    "n_series": 20,
+    "main_period": 24.0,
+    "n_clusters": 4
+  },
+  {
+    "index": 20,
+    "name": "cointegrated_clusters",
+    "n_steps": 10000,
+    "n_series": 18,
+    "main_period": 48.0,
+    "n_clusters": 3
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "name": "var_block_stable",
+  "description": "VAR(1) par blocs, sans saisonnalité.",
+  "n_steps": 10000,
+  "n_series": 20,
+  "periods": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "main_period": null,
+  "meta": {}
+}

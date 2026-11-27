@@ -1,0 +1,53 @@
+{
+  "name": "amplitude_modulated",
+  "description": "Saisonnalité commune, amplitude modulée par cluster.",
+  "n_steps": 10000,
+  "n_series": 10,
+  "periods": [
+    [
+      24.0
+    ],
+    [
+      24.0
+    ],
+    [
+      24.0
+    ],
+    [
+      24.0
+    ],
+    [
+      24.0
+    ],
+    [
+      24.0
+    ],
+    [
+      24.0
+    ],
+    [
+      24.0
+    ],
+    [
+      24.0
+    ],
+    [
+      24.0
+    ]
+  ],
+  "main_period": 24.0,
+  "meta": {
+    "modulation_periods": [
+      3000.0,
+      3000.0,
+      1200.0,
+      1200.0,
+      3000.0,
+      1200.0,
+      3000.0,
+      3000.0,
+      1200.0,
+      1200.0
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "garch_sectors",
+  "description": "Rendements GARCH, volatilité saisonnière, secteurs.",
+  "n_steps": 10000,
+  "n_series": 16,
+  "periods": [
+    [
+      78.0
+    ],
+    [
+      78.0
+    ],
+    [
+      78.0
+    ],
+    [
+      78.0
+    ],
+    [
+      78.0
+    ],
+    [
+      78.0
+    ],
+    [
+      78.0
+    ],
+    [
+      78.0
+    ],
+    [
+      78.0
+    ],
+    [
+      78.0
+    ],
+    [
+      78.0
+    ],
+    [
+      78.0
+    ],
+    [
+      78.0
+    ],
+    [
+      78.0
+    ],
+    [
+      78.0
+    ],
+    [
+      78.0
+    ]
+  ],
+  "main_period": 78.0,
+  "meta": {
+    "periodicity_in": "volatility"
+  }
+}

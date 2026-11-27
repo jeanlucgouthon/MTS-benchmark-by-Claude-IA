@@ -1,0 +1,46 @@
+{
+  "name": "coupled_van_der_pol",
+  "description": "Oscillateurs de Van der Pol couplés par cluster.",
+  "n_steps": 10000,
+  "n_series": 12,
+  "periods": [
+    [
+      454.5
+    ],
+    [
+      56.8
+    ],
+    [
+      100.0
+    ],
+    [
+      454.5
+    ],
+    [
+      55.2
+    ],
+    [
+      56.8
+    ],
+    [
+      99.0
+    ],
+    [
+      100.0
+    ],
+    [
+      454.5
+    ],
+    [
+      55.2
+    ],
+    [
+      99.0
+    ],
+    [
+      454.5
+    ]
+  ],
+  "main_period": null,
+  "meta": {}
+}

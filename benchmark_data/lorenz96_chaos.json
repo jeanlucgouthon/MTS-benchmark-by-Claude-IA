@@ -1,0 +1,33 @@
+{
+  "name": "lorenz96_chaos",
+  "description": "Système chaotique de Lorenz-96.",
+  "n_steps": 10000,
+  "n_series": 20,
+  "periods": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "main_period": null,
+  "meta": {
+    "forcing": 8.0,
+    "dt": 0.05
+  }
+}
